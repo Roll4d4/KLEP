@@ -1,3 +1,7 @@
+Legacy experimental repository
+This repository preserves the original KLEP research prototype. It contains incomplete, incompatible, and experimental systems and should not be treated as a production-ready Unity package.
+A smaller supported implementation, based on the version used in my current projects, is planned as KLEP Core. This repository remains public as development history and conceptual reference.
+
 Visit https://roll4d4.github.io/KLEP/ for the philosophies behind KLEP.
 
 Visit https://github.com/Roll4d4/KLEP/wiki for an indepth implementation of KLEP.
