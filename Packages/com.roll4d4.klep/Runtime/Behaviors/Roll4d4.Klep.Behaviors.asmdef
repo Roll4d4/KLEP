@@ -1,0 +1,16 @@
+{
+  "name": "Roll4d4.Klep.Behaviors",
+  "rootNamespace": "Roll4d4.Klep.Behaviors",
+  "references": [
+    "Roll4d4.Klep.Core"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

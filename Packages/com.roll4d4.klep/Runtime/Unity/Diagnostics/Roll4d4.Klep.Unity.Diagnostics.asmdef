@@ -1,0 +1,21 @@
+{
+  "name": "Roll4d4.Klep.Unity.Diagnostics",
+  "rootNamespace": "Roll4d4.Klep.Unity.Diagnostics",
+  "references": [
+    "Roll4d4.Klep.Unity",
+    "Roll4d4.Klep.Core",
+    "Roll4d4.Klep.Observer",
+    "Roll4d4.Klep.Emotion",
+    "Roll4d4.Klep.Ethics",
+    "Roll4d4.Klep.Memory"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

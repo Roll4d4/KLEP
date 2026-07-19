@@ -1,0 +1,20 @@
+{
+  "name": "com.roll4d4.klep",
+  "version": "0.1.0-preview.1",
+  "displayName": "KLEP Core",
+  "description": "Deterministic and inspectable symbolic behavior tools for Unity and headless .NET use.",
+  "unity": "6000.0",
+  "documentationUrl": "https://roll4d4.github.io/KLEP/",
+  "changelogUrl": "https://github.com/Roll4d4/KLEP/blob/main/Packages/com.roll4d4.klep/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Roll4d4/KLEP/blob/main/License",
+  "keywords": [
+    "ai",
+    "behavior",
+    "symbolic",
+    "deterministic",
+    "inspectable"
+  ],
+  "author": {
+    "name": "Roll4d4"
+  }
+}

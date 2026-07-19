@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RestoreIgnoreFailedSources>true</RestoreIgnoreFailedSources>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Agents/KLEPAgentTrace.cs"
+             Link="Core/Agents/KLEPAgentTrace.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Agents/KLEPKeyEnvironmentSignature.cs"
+             Link="Core/Agents/KLEPKeyEnvironmentSignature.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/KLEPNeuron.cs"
+             Link="Core/KLEPNeuron.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/KLEPLock.cs"
+             Link="Core/KLEPLock.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableDefinition.cs"
+             Link="Core/Executables/KLEPExecutableDefinition.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableEvaluation.cs"
+             Link="Core/Executables/KLEPExecutableEvaluation.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableScore.cs"
+             Link="Core/Executables/KLEPExecutableScore.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableBase.cs"
+             Link="Core/Executables/KLEPExecutableBase.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableLifecycle.cs"
+             Link="Core/Executables/KLEPExecutableLifecycle.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableOutput.cs"
+             Link="Core/Executables/KLEPExecutableOutput.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableTrace.cs"
+             Link="Core/Executables/KLEPExecutableTrace.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Goals/KLEPGoal.cs"
+             Link="Core/Goals/KLEPGoal.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Keys/KLEPKey.cs"
+             Link="Core/Keys/KLEPKey.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Keys/KLEPKeyExchange.cs"
+             Link="Core/Keys/KLEPKeyExchange.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Keys/KLEPKeyStore.cs"
+             Link="Core/Keys/KLEPKeyStore.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/KLEPObservedKeySensorExecutable.cs"
+             Link="Behaviors/KLEPObservedKeySensorExecutable.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,20 @@
+{
+  "name": "Roll4d4.Klep.Cognition",
+  "rootNamespace": "Roll4d4.Klep.Cognition",
+  "references": [
+    "Roll4d4.Klep.Core",
+    "Roll4d4.Klep.Emotion",
+    "Roll4d4.Klep.Ethics",
+    "Roll4d4.Klep.Memory",
+    "Roll4d4.Klep.Observer"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

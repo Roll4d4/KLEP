@@ -1,0 +1,14 @@
+{
+  "name": "Roll4d4.Klep.Emotion",
+  "rootNamespace": "Roll4d4.Klep.Emotion",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

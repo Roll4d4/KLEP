@@ -1,0 +1,16 @@
+{
+  "name": "Roll4d4.Klep.Ethics",
+  "rootNamespace": "Roll4d4.Klep.Ethics",
+  "references": [
+    "Roll4d4.Klep.Emotion"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

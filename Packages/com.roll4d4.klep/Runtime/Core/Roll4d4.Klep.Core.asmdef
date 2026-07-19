@@ -1,0 +1,14 @@
+{
+  "name": "Roll4d4.Klep.Core",
+  "rootNamespace": "Roll4d4.Klep.Core",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

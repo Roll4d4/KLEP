@@ -1,0 +1,162 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RestoreIgnoreFailedSources>true</RestoreIgnoreFailedSources>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Emotion/KLEPEmotion.cs"
+             Link="Emotion/KLEPEmotion.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Ethics/KLEPEthics.cs"
+             Link="Ethics/KLEPEthics.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Memory/*.cs"
+             Link="Memory/%(Filename)%(Extension)" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Observer/*.cs"
+             Link="Observer/%(Filename)%(Extension)" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Cognition/*.cs"
+             Link="Cognition/%(Filename)%(Extension)" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Agents/KLEPAgent.cs"
+             Link="Core/Agents/KLEPAgent.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Agents/KLEPAgentConfiguration.cs"
+             Link="Core/Agents/KLEPAgentConfiguration.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Agents/KLEPAgentTrace.cs"
+             Link="Core/Agents/KLEPAgentTrace.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Agents/KLEPKeyEnvironmentSignature.cs"
+             Link="Core/Agents/KLEPKeyEnvironmentSignature.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/KLEPNeuron.cs"
+             Link="Core/KLEPNeuron.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/KLEPLock.cs"
+             Link="Core/KLEPLock.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableDefinition.cs"
+             Link="Core/Executables/KLEPExecutableDefinition.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableEvaluation.cs"
+             Link="Core/Executables/KLEPExecutableEvaluation.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableScore.cs"
+             Link="Core/Executables/KLEPExecutableScore.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableBase.cs"
+             Link="Core/Executables/KLEPExecutableBase.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableLifecycle.cs"
+             Link="Core/Executables/KLEPExecutableLifecycle.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableOutput.cs"
+             Link="Core/Executables/KLEPExecutableOutput.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Executables/KLEPExecutableTrace.cs"
+             Link="Core/Executables/KLEPExecutableTrace.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Goals/KLEPGoal.cs"
+             Link="Core/Goals/KLEPGoal.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Keys/KLEPKey.cs"
+             Link="Core/Keys/KLEPKey.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Keys/KLEPKeyExchange.cs"
+             Link="Core/Keys/KLEPKeyExchange.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Keys/KLEPKeyStore.cs"
+             Link="Core/Keys/KLEPKeyStore.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/KLEPObservedKeySensorExecutable.cs"
+             Link="Behaviors/KLEPObservedKeySensorExecutable.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Input/KLEPKeyboardMovementInput.cs"
+             Link="Behaviors/Input/KLEPKeyboardMovementInput.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Input/KLEPKeyboardMovementSensorExecutable.cs"
+             Link="Behaviors/Input/KLEPKeyboardMovementSensorExecutable.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Input/KLEPMouseAimObservation.cs"
+             Link="Behaviors/Input/KLEPMouseAimObservation.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Input/KLEPMouseAimSensorExecutable.cs"
+             Link="Behaviors/Input/KLEPMouseAimSensorExecutable.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Input/KLEPPlayerInputBehaviorValidation.cs"
+             Link="Behaviors/Input/KLEPPlayerInputBehaviorValidation.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Input/KLEPPlayerLocomotionExecutable.cs"
+             Link="Behaviors/Input/KLEPPlayerLocomotionExecutable.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Zombie/KLEPEnemyObservation.cs"
+             Link="Behaviors/Zombie/KLEPEnemyObservation.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Zombie/KLEPEnemyObservationSensorExecutable.cs"
+             Link="Behaviors/Zombie/KLEPEnemyObservationSensorExecutable.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Zombie/KLEPEnemyTargetRouterExecutable.cs"
+             Link="Behaviors/Zombie/KLEPEnemyTargetRouterExecutable.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Zombie/KLEPEdgeObservation.cs"
+             Link="Behaviors/Zombie/KLEPEdgeObservation.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Zombie/KLEPEdgeObservationSensorExecutable.cs"
+             Link="Behaviors/Zombie/KLEPEdgeObservationSensorExecutable.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Zombie/KLEPDeterministicWanderRouterExecutable.cs"
+             Link="Behaviors/Zombie/KLEPDeterministicWanderRouterExecutable.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Zombie/KLEPZombieMoveExecutable.cs"
+             Link="Behaviors/Zombie/KLEPZombieMoveExecutable.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Zombie/KLEPZombieAttackExecutable.cs"
+             Link="Behaviors/Zombie/KLEPZombieAttackExecutable.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Zombie/KLEPZombieWanderExecutable.cs"
+             Link="Behaviors/Zombie/KLEPZombieWanderExecutable.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Behaviors/Zombie/KLEPZombieAvoidEdgeExecutable.cs"
+             Link="Behaviors/Zombie/KLEPZombieAvoidEdgeExecutable.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Keys/KLEPKeyAsset.cs"
+             Link="Unity/Keys/KLEPKeyAsset.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Keys/KLEPKeyDefinitionCache.cs"
+             Link="Unity/Keys/KLEPKeyDefinitionCache.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Observation/IKLEPObservationSource.cs"
+             Link="Unity/Observation/IKLEPObservationSource.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Observation/IKLEPExecutableProvider.cs"
+             Link="Unity/Observation/IKLEPExecutableProvider.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Observation/IKLEPAgentTickSink.cs"
+             Link="Unity/Observation/IKLEPAgentTickSink.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Observation/IKLEPAgentCompositionSource.cs"
+             Link="Unity/Observation/IKLEPAgentCompositionSource.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Observation/KLEPAgentCompositionResolver.cs"
+             Link="Unity/Observation/KLEPAgentCompositionResolver.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Observation/KLEPGroundSensor.cs"
+             Link="Unity/Observation/KLEPGroundSensor.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Observation/KLEPNeuronRunner.cs"
+             Link="Unity/Observation/KLEPNeuronRunner.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Diagnostics/*.cs"
+             Link="Unity/Diagnostics/%(Filename)%(Extension)" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Zombie/KLEPEntityIdentity.cs"
+             Link="Unity/Zombie/KLEPEntityIdentity.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Zombie/KLEPEnemySensor.cs"
+             Link="Unity/Zombie/KLEPEnemySensor.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Zombie/KLEPGroundEdgeSensor.cs"
+             Link="Unity/Zombie/KLEPGroundEdgeSensor.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Zombie/KLEPZombieController.cs"
+             Link="Unity/Zombie/KLEPZombieController.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Unity/Input/KLEPPlayerTargetController.cs"
+             Link="Unity/Input/KLEPPlayerTargetController.cs" />
+    <Compile Include="../../../Assets/KLEPZombieTest/Runtime/KLEPWasdInputSensor.cs"
+             Link="ZombieTest/KLEPWasdInputSensor.cs" />
+    <Compile Include="../../../Assets/KLEPZombieTest/Runtime/KLEPMouseAimInputSensor.cs"
+             Link="ZombieTest/KLEPMouseAimInputSensor.cs" />
+    <Compile Include="../../../Assets/KLEPZombieTest/Runtime/KLEPZombieTestBootstrap.cs"
+             Link="ZombieTest/KLEPZombieTestBootstrap.cs" />
+    <Compile Include="../../../Assets/KLEPZombieTest/Runtime/KLEPZombieNeutralCognition.cs"
+             Link="ZombieTest/KLEPZombieNeutralCognition.cs" />
+    <Compile Include="../../../Assets/KLEPZombieTest/Runtime/KLEPZombieCognitionSource.cs"
+             Link="ZombieTest/KLEPZombieCognitionSource.cs" />
+    <Compile Include="../../../Assets/KLEPZombieTest/Editor/KLEPZombieTestSceneBuilder.cs"
+             Link="ZombieTest/Editor/KLEPZombieTestSceneBuilder.cs" />
+    <Compile Include="../../../Assets/KLEPZombieTest/Editor/KLEPZombieShowcaseBuild.cs"
+             Link="ZombieTest/Editor/KLEPZombieShowcaseBuild.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Editor/Keys/KLEPKeyAssetEditor.cs"
+             Link="Editor/Keys/KLEPKeyAssetEditor.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Editor/Observatory/*.cs"
+             Link="Editor/Observatory/%(Filename)%(Extension)" />
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>C:/Program Files/Unity/Hub/Editor/6000.5.4f1/Editor/Data/Managed/UnityEngine/UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>C:/Program Files/Unity/Hub/Editor/6000.5.4f1/Editor/Data/Managed/UnityEngine/UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>C:/Program Files/Unity/Hub/Editor/6000.5.4f1/Editor/Data/Managed/UnityEngine/UnityEngine.AudioModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>C:/Program Files/Unity/Hub/Editor/6000.5.4f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>../../../Library/ScriptAssemblies/Unity.InputSystem.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEditor.CoreModule">
+      <HintPath>C:/Program Files/Unity/Hub/Editor/6000.5.4f1/Editor/Data/Managed/UnityEngine/UnityEditor.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

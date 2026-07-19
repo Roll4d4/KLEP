@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 782e9ed7ee7b469d88533c68b1f08ef2, type: 3}
+  m_Name: WanderDirection
+  m_EditorClassIdentifier:
+  stableId: f7b4e27c3a5d4edca9a68e561be86f92
+  displayName: Wander Direction
+  description: The deterministic wander router selected this local heading for the current Tick.
+  scope: 0
+  defaultLifetime: 0
+  baseAttractiveness: 0
+  defaultPayload: []

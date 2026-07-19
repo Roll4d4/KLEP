@@ -1,0 +1,25 @@
+{
+  "name": "Roll4d4.Klep.ZombieTest",
+  "rootNamespace": "Roll4d4.Klep.ZombieTest",
+  "references": [
+    "Roll4d4.Klep.Core",
+    "Roll4d4.Klep.Behaviors",
+    "Roll4d4.Klep.Unity",
+    "Roll4d4.Klep.Cognition",
+    "Roll4d4.Klep.Emotion",
+    "Roll4d4.Klep.Ethics",
+    "Roll4d4.Klep.Memory",
+    "Roll4d4.Klep.Observer",
+    "Roll4d4.Klep.Unity.Diagnostics",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

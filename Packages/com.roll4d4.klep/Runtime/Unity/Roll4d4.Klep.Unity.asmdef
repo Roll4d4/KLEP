@@ -1,0 +1,17 @@
+{
+  "name": "Roll4d4.Klep.Unity",
+  "rootNamespace": "Roll4d4.Klep.Unity",
+  "references": [
+    "Roll4d4.Klep.Core",
+    "Roll4d4.Klep.Behaviors"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RestoreIgnoreFailedSources>true</RestoreIgnoreFailedSources>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <PropertyGroup Condition="Exists('../../../Packages/com.roll4d4.klep/Runtime/Memory/KLEPMemory.cs')">
+    <DefineConstants>$(DefineConstants);KLEP_MEMORY_RUNTIME</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/**/*.cs"
+             Exclude="../../../Packages/com.roll4d4.klep/Runtime/Core/Agents/**/*.cs"
+             Link="Core/%(RecursiveDir)%(Filename)%(Extension)" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Agents/KLEPAgentTrace.cs"
+             Link="Core/Agents/KLEPAgentTrace.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Core/Agents/KLEPKeyEnvironmentSignature.cs"
+             Link="Core/Agents/KLEPKeyEnvironmentSignature.cs" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Emotion/*.cs"
+             Link="Emotion/%(Filename)%(Extension)" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Ethics/*.cs"
+             Link="Ethics/%(Filename)%(Extension)" />
+    <Compile Include="../../../Packages/com.roll4d4.klep/Runtime/Memory/*.cs"
+             Link="Memory/%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

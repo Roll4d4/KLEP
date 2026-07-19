@@ -1,0 +1,18 @@
+{
+  "name": "Roll4d4.Klep.Memory",
+  "rootNamespace": "Roll4d4.Klep.Memory",
+  "references": [
+    "Roll4d4.Klep.Core",
+    "Roll4d4.Klep.Emotion",
+    "Roll4d4.Klep.Ethics"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

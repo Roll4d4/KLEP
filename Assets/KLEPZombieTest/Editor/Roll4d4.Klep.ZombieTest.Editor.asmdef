@@ -1,0 +1,19 @@
+{
+  "name": "Roll4d4.Klep.ZombieTest.Editor",
+  "rootNamespace": "Roll4d4.Klep.ZombieTest.Editor",
+  "references": [
+    "Roll4d4.Klep.Unity",
+    "Roll4d4.Klep.ZombieTest"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
