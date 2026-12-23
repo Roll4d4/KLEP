@@ -1,6 +1,6 @@
 # KLEP Software License (KSL-1.0)
 
-Copyright (c) [2024] [Aron Irel Lewis Pence]
+Copyright (c) [2024] [Roll4d4]
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of
 this software and associated documentation files (the "Software"), to deal in
